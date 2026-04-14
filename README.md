@@ -26,6 +26,10 @@ forge test
 
 Deploy instructions: [contracts/README.md](contracts/README.md).
 
+## Production
+
+- Live app: [https://simple-rpg-one.vercel.app](https://simple-rpg-one.vercel.app) (set `NEXT_PUBLIC_SITE_URL` on Vercel to match).
+
 ## Verification
 
 - `forge test` in `contracts/`.

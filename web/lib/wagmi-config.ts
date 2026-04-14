@@ -2,11 +2,10 @@ import { http, createConfig, createStorage, cookieStorage } from "wagmi";
 import { base } from "wagmi/chains";
 import { injected, baseAccount } from "wagmi/connectors";
 import { walletConnect } from "wagmi/connectors";
-import { SITE_NAME } from "./constants";
+import { SITE_NAME, SITE_URL_FALLBACK } from "./constants";
 
 const wcId = process.env.NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID;
-const siteBase =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://localhost:3000";
+const siteBase = process.env.NEXT_PUBLIC_SITE_URL ?? SITE_URL_FALLBACK;
 
 const connectors = [
   injected(),

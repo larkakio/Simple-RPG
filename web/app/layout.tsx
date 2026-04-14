@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import { Orbitron, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/components/providers";
-import { BASE_APP_ID_FALLBACK, SITE_NAME } from "@/lib/constants";
+import {
+  BASE_APP_ID_FALLBACK,
+  SITE_NAME,
+  SITE_URL_FALLBACK,
+} from "@/lib/constants";
 
 const display = Orbitron({
   subsets: ["latin"],
@@ -16,10 +20,8 @@ const body = DM_Sans({
   weight: ["400", "500", "600", "700"],
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://localhost:3000";
-const appId =
-  process.env.NEXT_PUBLIC_BASE_APP_ID ?? BASE_APP_ID_FALLBACK;
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? SITE_URL_FALLBACK;
+const appId = process.env.NEXT_PUBLIC_BASE_APP_ID ?? BASE_APP_ID_FALLBACK;
 
 export const metadata: Metadata = {
   title: `${SITE_NAME} — grid RPG on Base`,
